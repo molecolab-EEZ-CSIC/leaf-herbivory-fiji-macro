@@ -1,4 +1,5 @@
 # Leaf Herbivory Quantification (Fiji macro)
+[![DOI](https://zenodo.org/badge/github/1473282207.svg)](https://doi.org/10.5281/zenodo.24564659) 
 
 A semi-automated Fiji/ImageJ macro to quantify leaf herbivory, expressed as the percentage of leaf area consumed, from photographs of whole leaves taken on millimetre paper.
 
@@ -6,7 +7,7 @@ It was developed to measure leaflet damage caused by chewing herbivores in tomat
 
 * **Macro:** `Leaf_Herbivory_Quantification.ijm`
 * **Developed with:** Fiji (ImageJ 1.54p)
-* **Citation:** please cite this repository (https://github.com/molecolab-EEZ-CSIC/leaf-herbivory-fiji-macro).
+* **Citation:** please cite this software as https://doi.org/10.5281/zenodo.24564660 (Zenodo archive of release v1.0.0).
 
 ## How it works
 
